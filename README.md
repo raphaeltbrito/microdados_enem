@@ -28,3 +28,5 @@ Após todo o trabalho de coleta e processamento dos dados, criamos um Google Dri
 | Q003 | Grupo que corresponde a ocupação do pai | Grupo 1: lavrador, pescador, lenhador...|
 | Q004 | Grupo que corresponde a ocupação da mãe | Grupo 5: médico, engenheiro, delegado...|
 | Q006 | Renda mensal familiar | De R$1.320,01 até R$1980,00|
+
+Link dos dados no drive: https://drive.google.com/file/d/1CWy_ogqFJKvfk4vOAHEy0Kf8ZZhXBDS9/view?usp=sharing
